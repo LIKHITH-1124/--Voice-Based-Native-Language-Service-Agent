@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+openai
+langchain
+langchain-openai
+langgraph
+edge-tts
+python-dotenv
+pydantic
+aiofiles
+soundfile
+numpy
+groq
